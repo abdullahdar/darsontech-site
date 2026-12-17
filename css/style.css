@@ -1,0 +1,70 @@
+/* Website template by freewebsitetemplates.com */
+body {
+	background: url(../images/bg-body.gif) repeat center top;
+	color: #a47c50;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	margin: 0;
+	min-width: 960px;
+	padding: 0;
+}
+a {
+	outline: none;
+}
+img {
+	border: 0;
+}
+p {
+	letter-spacing: 0.05em;
+	line-height: 24px;
+	text-align: justify;
+}
+p a,
+#body div div ul li a {
+	color: #a47c50;
+}
+p a:hover,
+#body div div ul li a:hover,
+#body div div#blog ul li ul li a:hover {
+	color: #83450e;
+	text-decoration: underline;
+}
+#header {
+	height: 150px;
+	margin: 0 auto 10px;
+	width: 850px;
+}
+#header a {
+	display: inline-block;
+}
+#body {
+	overflow: hidden;
+	margin: 0 auto 40px;
+	width: 1050px;
+}
+#body div {
+	background: #fff;
+	border: 1px solid #e1e1e1;
+	padding: 0 25px 25px;
+	width: 906px;
+}
+#body div#figure {
+	background: none;
+	border: 0;
+	overflow: hidden;
+	padding: 0;
+	width: auto;
+}
+#body div#figure a {
+	display: block;
+	float: left;
+	margin: 0 0 0 20px;
+}
+#body div#figure a img {
+	display: block;
+	filter: alpha(opacity=100);/* Needed for IE8 and old versions */
+	opacity: 1;
+}
+#body div#figure a:first-child {
+	margin: 0;
+}
